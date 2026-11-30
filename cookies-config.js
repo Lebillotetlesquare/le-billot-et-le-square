@@ -1,5 +1,9 @@
 window.tarteaucitronForceLanguage = "fr";
 
+// Conservation du choix de consentement pendant 180 jours.
+window.tarteaucitronForceExpire = 180;
+window.tarteaucitronExpireInDay = true;
+
 tarteaucitron.init({
   privacyUrl: "/confidentialite.html",
   hashtag: "#gestion-cookies",
