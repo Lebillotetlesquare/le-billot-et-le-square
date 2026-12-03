@@ -2,45 +2,97 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Conseils de boucher | Le Billot &amp; le Square</title>
 
-  <meta
-    name="description"
-    content="Les conseils du Billot de Daguerre et de la Boucherie du Square : choix des morceaux, préparation et idées de saison."
-  >
+  <meta name="description"
+    content="Les conseils du Billot de Daguerre et de la Boucherie du Square : choix des morceaux, préparation et idées de saison.">
 
-  <!-- À retirer lors de la publication du premier article. -->
+  <!-- À retirer lors de la publication du premier article -->
   <meta name="robots" content="noindex, follow">
 
-  <link
-    rel="canonical"
-    href="https://lebillotetlesquare.fr/conseils-de-boucher"
-  >
+  <link rel="canonical"
+    href="https://lebillotetlesquare.fr/conseils-de-boucher">
 
-  <link
-    rel="icon"
-    href="/favicon_lebillotetlesquare.png"
-    type="image/png"
-  >
+  <link rel="icon" type="image/png"
+    href="/favicon_lebillotetlesquare.png">
 
+  <!-- GOOGLE FONTS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Montserrat:wght@400;500;600&amp;display=swap"
-    rel="stylesheet"
-  >
+    rel="stylesheet">
 
-  <link rel="stylesheet" href="/style.css">
+  <!-- FEUILLE DE STYLE COMMUNE -->
+  <link rel="stylesheet" href="style.css">
 
-  <!-- Gestion du consentement existante -->
+  <!-- GESTION DES COOKIES -->
   <script src="/tarteaucitron.js-master/tarteaucitron.min.js"></script>
   <script src="/cookies-config.js"></script>
 
   <style>
-    /* BASE */
+
+    /* ========================================
+       HEADER COMMUN DU SITE
+       ======================================== */
+
+    .internal-header {
+      background: #0c0b0a;
+      color: white;
+    }
+
+    .internal-header .site-header {
+      border-bottom: 1px solid rgba(255,255,255,.16);
+    }
+
+    /* MENU HAMBURGER MOBILE */
+
+    .menu-toggle {
+      display: none;
+      width: 46px;
+      height: 46px;
+      padding: 0;
+      border: 1px solid rgba(255,255,255,.45);
+      background: rgba(0,0,0,.12);
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      position: relative;
+      z-index: 1002;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 21px;
+      height: 1.5px;
+      background: white;
+      transition: transform .25s ease, opacity .25s ease;
+    }
+
+    .menu-toggle.is-open span:nth-child(1) {
+      transform: translateY(6.5px) rotate(45deg);
+    }
+
+    .menu-toggle.is-open span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle.is-open span:nth-child(3) {
+      transform: translateY(-6.5px) rotate(-45deg);
+    }
+
+    .mobile-menu {
+      display: none;
+    }
+
+    /* ========================================
+       STYLES PROPRES AU BLOG
+       ======================================== */
 
     .cb-page {
       margin: 0;
@@ -99,104 +151,7 @@
       top: 15px;
     }
 
-    /* EN-TÊTE */
-
-    .cb-header {
-      background: #100e0c;
-      color: white;
-    }
-
-    .cb-header-inner {
-      width: min(1400px, calc(100% - 48px));
-      min-height: 100px;
-      margin: auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 30px;
-      position: relative;
-    }
-
-    .cb-brand {
-      display: flex;
-      flex-direction: column;
-      text-decoration: none;
-      flex-shrink: 0;
-    }
-
-    .cb-brand-name {
-      font: 500 30px/1.1 "Cormorant Garamond", Georgia, serif;
-    }
-
-    .cb-brand-sub {
-      margin-top: 8px;
-      font-size: 10px;
-      letter-spacing: .18em;
-      text-transform: uppercase;
-      color: #c2b9ae;
-    }
-
-    .cb-nav {
-      display: flex;
-      align-items: center;
-      gap: 26px;
-      font: 17px/1.5 "Cormorant Garamond", Georgia, serif;
-    }
-
-    .cb-nav a {
-      text-decoration: none;
-      white-space: nowrap;
-    }
-
-    .cb-nav a:hover {
-      color: #cbb59a;
-    }
-
-    .cb-current {
-      border-bottom: 1px solid #bca58b;
-      padding-bottom: 4px;
-    }
-
-    .cb-shops-menu {
-      position: relative;
-    }
-
-    .cb-shops-menu summary {
-      cursor: pointer;
-      white-space: nowrap;
-    }
-
-    .cb-shops-links {
-      position: absolute;
-      z-index: 30;
-      top: 36px;
-      left: -18px;
-      width: 240px;
-      padding: 12px;
-      background: #100e0c;
-      border: 1px solid #64584b;
-    }
-
-    .cb-shops-links a {
-      display: block;
-      padding: 10px;
-    }
-
-    .cb-header-cta {
-      padding: 12px 18px;
-      border: 1px solid #a89d90;
-      text-decoration: none;
-      font-size: 12px;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
-
-    .cb-mobile {
-      display: none;
-    }
-
-    /* INTRODUCTION */
+    /* FIL D'ARIANE */
 
     .cb-breadcrumb {
       display: flex;
@@ -209,6 +164,8 @@
     .cb-breadcrumb a {
       text-decoration: none;
     }
+
+    /* INTRODUCTION */
 
     .cb-intro {
       padding: 45px 0 48px;
@@ -271,7 +228,7 @@
       color: #685f55;
     }
 
-    /* Grille prête pour les futurs aperçus */
+    /* GRILLE DES FUTURS ARTICLES */
 
     .cb-grid {
       display: grid;
@@ -346,6 +303,7 @@
     /* PIED DE PAGE */
 
     .cb-footer {
+      font: 16px/1.8 "Montserrat", sans-serif;
       background: #100e0c;
       color: #eee7dc;
       padding: 45px 0 25px;
@@ -374,6 +332,10 @@
       font-size: 14px;
     }
 
+    .cb-footer a {
+      color: inherit;
+    }
+
     .cb-footer-nav a {
       text-decoration: none;
     }
@@ -398,82 +360,126 @@
       text-decoration: none;
     }
 
-    /* TABLETTE ET MENU MOBILE */
+    /* ========================================
+       MENU MOBILE COMMUN
+       ======================================== */
 
-    @media (max-width: 1250px) {
-      .cb-nav,
-      .cb-header-cta {
+    @media (max-width: 1100px) {
+
+      .site-header {
+        grid-template-columns: 1fr auto;
+      }
+
+      .main-nav,
+      .header-cta {
         display: none;
       }
 
-      .cb-mobile {
+      .menu-toggle {
+        display: flex;
+      }
+
+      .mobile-menu {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        display: flex;
+        flex-direction: column;
+        padding: 120px 28px 42px;
+        background: rgba(12,11,10,.985);
+        color: white;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-12px);
+        transition:
+          opacity .25s ease,
+          visibility .25s ease,
+          transform .25s ease;
+        overflow-y: auto;
+      }
+
+      .mobile-menu.is-open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      .mobile-menu-inner {
+        width: min(100%, 620px);
+        margin: 0 auto;
+      }
+
+      .mobile-menu-label {
+        margin: 0 0 16px;
+        font-size: 10px;
+        text-transform: uppercase;
+        letter-spacing: .25em;
+        color: rgba(255,255,255,.42);
+      }
+
+      .mobile-menu-group {
+        padding: 25px 0;
+        border-bottom: 1px solid rgba(255,255,255,.14);
+      }
+
+      .mobile-menu-main-link {
         display: block;
-      }
-
-      .cb-mobile > summary {
-        cursor: pointer;
-        list-style: none;
-        padding: 10px 0 10px 20px;
-        font-size: 14px;
-      }
-
-      .cb-mobile > summary::-webkit-details-marker {
-        display: none;
-      }
-
-      .cb-mobile > summary::after {
-        content: " ☰";
-        margin-left: 8px;
-      }
-
-      .cb-mobile[open] > summary::after {
-        content: " ×";
-      }
-
-      .cb-mobile nav {
-        position: absolute;
-        z-index: 40;
-        top: 100%;
-        right: -24px;
-        left: -24px;
-        display: grid;
-        gap: 18px;
-        padding: 28px 24px;
-        background: #100e0c;
-        border-top: 1px solid #443a30;
-      }
-
-      .cb-mobile nav a {
+        padding: 9px 0;
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: clamp(35px, 8vw, 48px);
+        line-height: 1;
         text-decoration: none;
-        font: 25px/1.3 "Cormorant Garamond", Georgia, serif;
       }
+
+      .mobile-submenu {
+        display: flex;
+        flex-direction: column;
+        gap: 13px;
+        margin-top: 20px;
+        padding-left: 17px;
+        border-left: 1px solid rgba(255,255,255,.25);
+      }
+
+      .mobile-submenu a {
+        color: rgba(255,255,255,.72);
+        font-size: 14px;
+        line-height: 1.5;
+        text-decoration: none;
+      }
+
+      .mobile-menu-footer {
+        margin-top: 45px;
+        font-size: 10px;
+        text-transform: uppercase;
+        letter-spacing: .19em;
+        color: rgba(255,255,255,.36);
+      }
+
+      body.menu-open {
+        overflow: hidden;
+      }
+
     }
 
-    /* TÉLÉPHONE */
+    @media (max-width: 600px) {
+
+      .menu-toggle {
+        width: 42px;
+        height: 42px;
+      }
+
+      .mobile-menu {
+        padding: 105px 20px 36px;
+      }
+
+    }
+
+    /* BLOG SUR MOBILE */
 
     @media (max-width: 700px) {
-      .cb-wrap,
-      .cb-header-inner {
+
+      .cb-wrap {
         width: calc(100% - 40px);
-      }
-
-      .cb-header-inner {
-        min-height: 88px;
-        gap: 12px;
-      }
-
-      .cb-brand-name {
-        font-size: 26px;
-      }
-
-      .cb-brand-sub {
-        font-size: 8px;
-        letter-spacing: .12em;
-      }
-
-      .cb-mobile nav {
-        left: -20px;
-        right: -20px;
       }
 
       .cb-intro {
@@ -533,94 +539,146 @@
       .cb-footer-bottom {
         flex-direction: column;
       }
+
     }
+
   </style>
 </head>
 
-<body class="cb-page">
+<body>
 
   <a class="cb-skip" href="#contenu">Aller au contenu</a>
 
-  <header class="cb-header">
-    <div class="cb-header-inner">
+  <!-- ========================================
+       HEADER IDENTIQUE À NOS PRODUITS
+       ======================================== -->
 
-      <a class="cb-brand" href="/">
-        <span class="cb-brand-name">Le Billot &amp; le Square</span>
-        <span class="cb-brand-sub">
-          Boucheries artisanales · Paris
-        </span>
+  <div class="internal-header">
+    <header class="site-header">
+
+      <a href="index.html" class="brand">
+        <span class="brand-main">Le Billot &amp; le Square</span>
+        <span class="brand-sub">Boucheries artisanales · Paris</span>
       </a>
 
-      <nav class="cb-nav" aria-label="Navigation principale">
+      <!-- NAVIGATION DESKTOP -->
 
-        <details class="cb-shops-menu">
-          <summary>Nos boutiques</summary>
+      <nav class="main-nav">
 
-          <div class="cb-shops-links">
-            <a href="/billot-de-daguerre">
-              Le Billot de Daguerre
-            </a>
-            <a href="/boucherie-du-square">
-              Boucherie du Square
-            </a>
+        <div class="nav-dropdown">
+
+          <button class="nav-dropdown-button">
+            Nos boutiques
+            <span class="nav-arrow">⌄</span>
+          </button>
+
+          <div class="dropdown-menu">
+            <a href="billot-de-daguerre.html">Le Billot de Daguerre</a>
+            <a href="boucherie-du-square.html">Boucherie du Square</a>
           </div>
-        </details>
 
-        <a href="/nos-produits">Nos produits</a>
-        <a href="/la-maison">La Maison</a>
-        <a href="/carte-de-saison">Notre carte de saison</a>
+        </div>
 
-        <a
-          class="cb-current"
-          href="/conseils-de-boucher"
-          aria-current="page"
-        >
-          Conseils de boucher
-        </a>
+        <a href="nos-produits.html">Nos produits</a>
+        <a href="la-maison.html">La Maison</a>
+        <a href="carte-de-saison.html">Notre carte de saison</a>
 
       </nav>
 
-      <a class="cb-header-cta" href="/nos-produits">
+      <a href="nos-produits.html" class="header-cta">
         Voir nos produits
+        <span>→</span>
       </a>
 
-      <details class="cb-mobile">
-        <summary>Menu</summary>
+      <!-- BOUTON HAMBURGER MOBILE -->
 
-        <nav aria-label="Navigation mobile">
-          <a href="/billot-de-daguerre">
-            Le Billot de Daguerre
-          </a>
-          <a href="/boucherie-du-square">
-            Boucherie du Square
-          </a>
-          <a href="/nos-produits">Nos produits</a>
-          <a href="/la-maison">La Maison</a>
-          <a href="/carte-de-saison">Notre carte de saison</a>
-          <a href="/conseils-de-boucher" aria-current="page">
-            Conseils de boucher
-          </a>
-        </nav>
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-      </details>
+    </header>
+  </div>
+
+  <!-- MENU MOBILE -->
+
+  <nav
+    class="mobile-menu"
+    id="mobileMenu"
+    aria-label="Navigation mobile"
+  >
+
+    <div class="mobile-menu-inner">
+
+      <div class="mobile-menu-group">
+
+        <p class="mobile-menu-label">Nos boutiques</p>
+
+        <div class="mobile-submenu">
+          <a href="billot-de-daguerre.html">Le Billot de Daguerre</a>
+          <a href="boucherie-du-square.html">Boucherie du Square</a>
+        </div>
+
+      </div>
+
+      <div class="mobile-menu-group">
+        <a href="nos-produits.html" class="mobile-menu-main-link">
+          Nos produits
+        </a>
+      </div>
+
+      <div class="mobile-menu-group">
+        <a href="la-maison.html" class="mobile-menu-main-link">
+          La Maison
+        </a>
+      </div>
+
+      <div class="mobile-menu-group">
+        <a href="carte-de-saison.html" class="mobile-menu-main-link">
+          Notre carte de saison
+        </a>
+      </div>
+
+      <div class="mobile-menu-footer">
+        Le Billot &amp; le Square · Paris
+      </div>
 
     </div>
-  </header>
 
-  <main id="contenu">
+  </nav>
+
+  <!-- ========================================
+       CONTENU DU BLOG
+       ======================================== -->
+
+  <main id="contenu" class="cb-page">
+
+    <!-- FIL D'ARIANE -->
 
     <div class="cb-wrap">
+
       <nav class="cb-breadcrumb" aria-label="Fil d’Ariane">
         <a href="/">Accueil</a>
         <span aria-hidden="true">/</span>
         <span aria-current="page">Conseils de boucher</span>
       </nav>
+
     </div>
+
+    <!-- INTRODUCTION -->
 
     <section
       class="cb-intro cb-wrap"
       aria-labelledby="blog-title"
     >
+
       <p class="cb-kicker">
         Le journal du Billot &amp; le Square
       </p>
@@ -635,20 +693,24 @@
       </p>
 
       <span class="cb-rule" aria-hidden="true"></span>
+
     </section>
+
+    <!-- ARTICLES -->
 
     <section
       class="cb-articles cb-wrap"
       aria-label="Les articles"
     >
+
       <p class="cb-kicker cb-section-label">
         Du comptoir à votre table
       </p>
 
-      <!--
-        Supprimer ce bloc lors de l’ajout du premier article.
-      -->
+      <!-- Supprimer ce bloc lors de l'ajout du premier article -->
+
       <div class="cb-empty">
+
         <h2>Nos premiers conseils arrivent bientôt.</h2>
 
         <p>
@@ -656,32 +718,37 @@
           de saison : retrouvez prochainement les conseils
           de nos équipes.
         </p>
+
       </div>
 
-      <!--
-        Ajouter ici les futurs aperçus,
-        du plus récent au plus ancien.
-      -->
+      <!-- Ajouter ici les futurs aperçus d'articles -->
+
       <div class="cb-grid"></div>
 
     </section>
+
+    <!-- PRÉSENTATION ÉDITORIALE -->
 
     <section
       class="cb-note"
       aria-labelledby="conseil-title"
     >
+
       <div class="cb-wrap cb-note-inner">
 
         <div>
+
           <p class="cb-kicker">Le goût du métier</p>
 
           <h2 id="conseil-title">
             Un bon repas commence<br>
             <em>par un bon conseil.</em>
           </h2>
+
         </div>
 
         <div>
+
           <p>
             Au Billot de Daguerre comme à la Boucherie du Square,
             nos équipes vous accompagnent dans le choix des
@@ -697,18 +764,23 @@
           <a class="cb-link" href="/la-maison">
             Découvrir notre maison
           </a>
+
         </div>
 
       </div>
+
     </section>
 
   </main>
+
+  <!-- FOOTER -->
 
   <footer class="cb-footer">
 
     <div class="cb-wrap cb-footer-top">
 
       <div>
+
         <div class="cb-footer-brand">
           Le Billot &amp; le Square
         </div>
@@ -717,18 +789,21 @@
           Deux boucheries artisanales à Paris,<br>
           dans les 14e et 15e arrondissements.
         </p>
+
       </div>
 
       <nav
         class="cb-footer-nav"
         aria-label="Navigation de pied de page"
       >
+
         <a href="/billot-de-daguerre">Le Billot de Daguerre</a>
         <a href="/boucherie-du-square">Boucherie du Square</a>
         <a href="/nos-produits">Nos produits</a>
         <a href="/la-maison">La Maison</a>
         <a href="/carte-de-saison">Notre carte de saison</a>
         <a href="/conseils-de-boucher">Conseils de boucher</a>
+
       </nav>
 
     </div>
@@ -746,6 +821,72 @@
     </div>
 
   </footer>
+
+  <!-- JAVASCRIPT MENU MOBILE COMMUN -->
+
+  <script>
+
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    function closeMobileMenu() {
+
+      menuToggle.classList.remove("is-open");
+      mobileMenu.classList.remove("is-open");
+      document.body.classList.remove("menu-open");
+
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Ouvrir le menu");
+
+    }
+
+    function openMobileMenu() {
+
+      menuToggle.classList.add("is-open");
+      mobileMenu.classList.add("is-open");
+      document.body.classList.add("menu-open");
+
+      menuToggle.setAttribute("aria-expanded", "true");
+      menuToggle.setAttribute("aria-label", "Fermer le menu");
+
+    }
+
+    menuToggle.addEventListener("click", function () {
+
+      const isOpen = mobileMenu.classList.contains("is-open");
+
+      if (isOpen) {
+        closeMobileMenu();
+      } else {
+        openMobileMenu();
+      }
+
+    });
+
+    mobileMenu.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", closeMobileMenu);
+    });
+
+    document.addEventListener("keydown", function (event) {
+
+      if (
+        event.key === "Escape" &&
+        mobileMenu.classList.contains("is-open")
+      ) {
+        closeMobileMenu();
+      }
+
+    });
+
+    window.addEventListener("resize", function () {
+
+      if (window.innerWidth > 1100) {
+        closeMobileMenu();
+      }
+
+    });
+
+  </script>
 
 </body>
 </html>
