@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Conseils de boucher | Le Billot &amp; le Square</title>
+
+  <meta
+    name="description"
+    content="Les conseils du Billot de Daguerre et de la Boucherie du Square : choix des morceaux, préparation et idées de saison."
+  >
+
+  <!-- À retirer lors de la publication du premier article. -->
+  <meta name="robots" content="noindex, follow">
+
+  <link
+    rel="canonical"
+    href="https://lebillotetlesquare.fr/conseils-de-boucher"
+  >
+
+  <link
+    rel="icon"
+    href="/favicon_lebillotetlesquare.png"
+    type="image/png"
+  >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Montserrat:wght@400;500;600&amp;display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="/style.css">
+
+  <!-- Gestion du consentement existante -->
+  <script src="/tarteaucitron.js-master/tarteaucitron.min.js"></script>
+  <script src="/cookies-config.js"></script>
+
+  <style>
+    /* BASE */
+
+    .cb-page {
+      margin: 0;
+      background: #f8f5ef;
+      color: #26221d;
+      font: 16px/1.8 "Montserrat", sans-serif;
+    }
+
+    .cb-page * {
+      box-sizing: border-box;
+    }
+
+    .cb-page a {
+      color: inherit;
+    }
+
+    .cb-page :focus-visible {
+      outline: 2px solid #a87c50;
+      outline-offset: 5px;
+    }
+
+    .cb-wrap {
+      width: min(1180px, calc(100% - 48px));
+      margin: auto;
+    }
+
+    .cb-page h1,
+    .cb-page h2,
+    .cb-page h3 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-weight: 500;
+    }
+
+    .cb-page em {
+      font-weight: 400;
+    }
+
+    .cb-kicker {
+      margin: 0 0 18px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .cb-skip {
+      position: absolute;
+      top: -100px;
+      left: 20px;
+      z-index: 100;
+      padding: 12px 20px;
+      background: white;
+    }
+
+    .cb-skip:focus {
+      top: 15px;
+    }
+
+    /* EN-TÊTE */
+
+    .cb-header {
+      background: #100e0c;
+      color: white;
+    }
+
+    .cb-header-inner {
+      width: min(1400px, calc(100% - 48px));
+      min-height: 100px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+      position: relative;
+    }
+
+    .cb-brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .cb-brand-name {
+      font: 500 30px/1.1 "Cormorant Garamond", Georgia, serif;
+    }
+
+    .cb-brand-sub {
+      margin-top: 8px;
+      font-size: 10px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: #c2b9ae;
+    }
+
+    .cb-nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font: 17px/1.5 "Cormorant Garamond", Georgia, serif;
+    }
+
+    .cb-nav a {
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .cb-nav a:hover {
+      color: #cbb59a;
+    }
+
+    .cb-current {
+      border-bottom: 1px solid #bca58b;
+      padding-bottom: 4px;
+    }
+
+    .cb-shops-menu {
+      position: relative;
+    }
+
+    .cb-shops-menu summary {
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .cb-shops-links {
+      position: absolute;
+      z-index: 30;
+      top: 36px;
+      left: -18px;
+      width: 240px;
+      padding: 12px;
+      background: #100e0c;
+      border: 1px solid #64584b;
+    }
+
+    .cb-shops-links a {
+      display: block;
+      padding: 10px;
+    }
+
+    .cb-header-cta {
+      padding: 12px 18px;
+      border: 1px solid #a89d90;
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .cb-mobile {
+      display: none;
+    }
+
+    /* INTRODUCTION */
+
+    .cb-breadcrumb {
+      display: flex;
+      gap: 12px;
+      padding: 24px 0;
+      font-size: 12px;
+      color: #685f55;
+    }
+
+    .cb-breadcrumb a {
+      text-decoration: none;
+    }
+
+    .cb-intro {
+      padding: 45px 0 48px;
+      text-align: center;
+    }
+
+    .cb-intro h1 {
+      margin: 15px 0 25px;
+      font-size: clamp(54px, 6.3vw, 88px);
+      line-height: 1.04;
+      letter-spacing: -.025em;
+    }
+
+    .cb-intro h1 em {
+      color: #76563a;
+    }
+
+    .cb-intro p:last-of-type {
+      max-width: 650px;
+      margin: 0 auto;
+      font-size: 17px;
+      line-height: 1.9;
+    }
+
+    .cb-rule {
+      display: block;
+      width: 64px;
+      height: 1px;
+      margin: 34px auto 0;
+      background: #99836b;
+    }
+
+    /* EMPLACEMENT DES ARTICLES */
+
+    .cb-articles {
+      padding-bottom: 75px;
+    }
+
+    .cb-section-label {
+      border-bottom: 1px solid #d5ccbf;
+      padding-bottom: 15px;
+      margin-bottom: 0;
+    }
+
+    .cb-empty {
+      padding: 62px 24px;
+      text-align: center;
+    }
+
+    .cb-empty h2 {
+      font-size: 38px;
+      line-height: 1.2;
+      margin: 0 0 18px;
+    }
+
+    .cb-empty p {
+      max-width: 600px;
+      margin: auto;
+      line-height: 1.9;
+      color: #685f55;
+    }
+
+    /* Grille prête pour les futurs aperçus */
+
+    .cb-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 44px 30px;
+    }
+
+    .cb-grid:empty {
+      display: none;
+    }
+
+    .cb-card img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+    }
+
+    .cb-card-meta {
+      margin: 20px 0 10px;
+      font-size: 12px;
+      color: #685f55;
+    }
+
+    .cb-card h2 {
+      margin: 0 0 14px;
+      font-size: 33px;
+      line-height: 1.15;
+    }
+
+    .cb-card h2 a {
+      text-decoration: none;
+    }
+
+    .cb-card p {
+      margin: 0 0 20px;
+    }
+
+    .cb-link {
+      display: inline-block;
+      text-decoration: none;
+      border-bottom: 1px solid #948270;
+      padding-bottom: 3px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    /* PRÉSENTATION ÉDITORIALE */
+
+    .cb-note {
+      padding: 65px 0;
+      background: #efe9df;
+      border-block: 1px solid #d5ccbf;
+    }
+
+    .cb-note-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .cb-note h2 {
+      font-size: 49px;
+      line-height: 1.08;
+      margin: 0;
+    }
+
+    .cb-note p:not(.cb-kicker) {
+      margin: 0 0 20px;
+    }
+
+    /* PIED DE PAGE */
+
+    .cb-footer {
+      background: #100e0c;
+      color: #eee7dc;
+      padding: 45px 0 25px;
+    }
+
+    .cb-footer-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+      padding-bottom: 30px;
+    }
+
+    .cb-footer-brand {
+      font: 30px/1.2 "Cormorant Garamond", Georgia, serif;
+    }
+
+    .cb-footer p {
+      font-size: 14px;
+      margin: 12px 0 0;
+    }
+
+    .cb-footer-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 14px;
+    }
+
+    .cb-footer-nav a {
+      text-decoration: none;
+    }
+
+    .cb-footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-top: 22px;
+      border-top: 1px solid #443a30;
+      font-size: 12px;
+    }
+
+    .cb-footer-bottom div {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .cb-footer-bottom a {
+      text-decoration: none;
+    }
+
+    /* TABLETTE ET MENU MOBILE */
+
+    @media (max-width: 1250px) {
+      .cb-nav,
+      .cb-header-cta {
+        display: none;
+      }
+
+      .cb-mobile {
+        display: block;
+      }
+
+      .cb-mobile > summary {
+        cursor: pointer;
+        list-style: none;
+        padding: 10px 0 10px 20px;
+        font-size: 14px;
+      }
+
+      .cb-mobile > summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .cb-mobile > summary::after {
+        content: " ☰";
+        margin-left: 8px;
+      }
+
+      .cb-mobile[open] > summary::after {
+        content: " ×";
+      }
+
+      .cb-mobile nav {
+        position: absolute;
+        z-index: 40;
+        top: 100%;
+        right: -24px;
+        left: -24px;
+        display: grid;
+        gap: 18px;
+        padding: 28px 24px;
+        background: #100e0c;
+        border-top: 1px solid #443a30;
+      }
+
+      .cb-mobile nav a {
+        text-decoration: none;
+        font: 25px/1.3 "Cormorant Garamond", Georgia, serif;
+      }
+    }
+
+    /* TÉLÉPHONE */
+
+    @media (max-width: 700px) {
+      .cb-wrap,
+      .cb-header-inner {
+        width: calc(100% - 40px);
+      }
+
+      .cb-header-inner {
+        min-height: 88px;
+        gap: 12px;
+      }
+
+      .cb-brand-name {
+        font-size: 26px;
+      }
+
+      .cb-brand-sub {
+        font-size: 8px;
+        letter-spacing: .12em;
+      }
+
+      .cb-mobile nav {
+        left: -20px;
+        right: -20px;
+      }
+
+      .cb-intro {
+        padding: 25px 0 40px;
+      }
+
+      .cb-intro h1 {
+        font-size: 58px;
+      }
+
+      .cb-intro h1 em {
+        display: block;
+      }
+
+      .cb-intro p:last-of-type {
+        font-size: 16px;
+      }
+
+      .cb-kicker {
+        font-size: 11px;
+      }
+
+      .cb-empty {
+        padding: 42px 0;
+      }
+
+      .cb-empty h2 {
+        font-size: 34px;
+      }
+
+      .cb-articles {
+        padding-bottom: 30px;
+      }
+
+      .cb-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cb-note {
+        padding: 45px 0;
+      }
+
+      .cb-note-inner {
+        grid-template-columns: 1fr;
+        gap: 26px;
+      }
+
+      .cb-note h2 {
+        font-size: 42px;
+      }
+
+      .cb-footer-top {
+        flex-direction: column;
+        gap: 25px;
+      }
+
+      .cb-footer-bottom {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body class="cb-page">
+
+  <a class="cb-skip" href="#contenu">Aller au contenu</a>
+
+  <header class="cb-header">
+    <div class="cb-header-inner">
+
+      <a class="cb-brand" href="/">
+        <span class="cb-brand-name">Le Billot &amp; le Square</span>
+        <span class="cb-brand-sub">
+          Boucheries artisanales · Paris
+        </span>
+      </a>
+
+      <nav class="cb-nav" aria-label="Navigation principale">
+
+        <details class="cb-shops-menu">
+          <summary>Nos boutiques</summary>
+
+          <div class="cb-shops-links">
+            <a href="/billot-de-daguerre">
+              Le Billot de Daguerre
+            </a>
+            <a href="/boucherie-du-square">
+              Boucherie du Square
+            </a>
+          </div>
+        </details>
+
+        <a href="/nos-produits">Nos produits</a>
+        <a href="/la-maison">La Maison</a>
+        <a href="/carte-de-saison">Notre carte de saison</a>
+
+        <a
+          class="cb-current"
+          href="/conseils-de-boucher"
+          aria-current="page"
+        >
+          Conseils de boucher
+        </a>
+
+      </nav>
+
+      <a class="cb-header-cta" href="/nos-produits">
+        Voir nos produits
+      </a>
+
+      <details class="cb-mobile">
+        <summary>Menu</summary>
+
+        <nav aria-label="Navigation mobile">
+          <a href="/billot-de-daguerre">
+            Le Billot de Daguerre
+          </a>
+          <a href="/boucherie-du-square">
+            Boucherie du Square
+          </a>
+          <a href="/nos-produits">Nos produits</a>
+          <a href="/la-maison">La Maison</a>
+          <a href="/carte-de-saison">Notre carte de saison</a>
+          <a href="/conseils-de-boucher" aria-current="page">
+            Conseils de boucher
+          </a>
+        </nav>
+
+      </details>
+
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <div class="cb-wrap">
+      <nav class="cb-breadcrumb" aria-label="Fil d’Ariane">
+        <a href="/">Accueil</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Conseils de boucher</span>
+      </nav>
+    </div>
+
+    <section
+      class="cb-intro cb-wrap"
+      aria-labelledby="blog-title"
+    >
+      <p class="cb-kicker">
+        Le journal du Billot &amp; le Square
+      </p>
+
+      <h1 id="blog-title">
+        Conseils <em>de boucher</em>
+      </h1>
+
+      <p>
+        Choisir les bons morceaux, préparer un repas de saison,
+        retrouver le plaisir de bien cuisiner.
+      </p>
+
+      <span class="cb-rule" aria-hidden="true"></span>
+    </section>
+
+    <section
+      class="cb-articles cb-wrap"
+      aria-label="Les articles"
+    >
+      <p class="cb-kicker cb-section-label">
+        Du comptoir à votre table
+      </p>
+
+      <!--
+        Supprimer ce bloc lors de l’ajout du premier article.
+      -->
+      <div class="cb-empty">
+        <h2>Nos premiers conseils arrivent bientôt.</h2>
+
+        <p>
+          Choix des morceaux, gestes de préparation et idées
+          de saison : retrouvez prochainement les conseils
+          de nos équipes.
+        </p>
+      </div>
+
+      <!--
+        Ajouter ici les futurs aperçus,
+        du plus récent au plus ancien.
+      -->
+      <div class="cb-grid"></div>
+
+    </section>
+
+    <section
+      class="cb-note"
+      aria-labelledby="conseil-title"
+    >
+      <div class="cb-wrap cb-note-inner">
+
+        <div>
+          <p class="cb-kicker">Le goût du métier</p>
+
+          <h2 id="conseil-title">
+            Un bon repas commence<br>
+            <em>par un bon conseil.</em>
+          </h2>
+        </div>
+
+        <div>
+          <p>
+            Au Billot de Daguerre comme à la Boucherie du Square,
+            nos équipes vous accompagnent dans le choix des
+            morceaux et de leur préparation.
+          </p>
+
+          <p>
+            Ce journal prolongera cet échange : des idées
+            de saison, des repères utiles et le plaisir
+            de partager de beaux produits.
+          </p>
+
+          <a class="cb-link" href="/la-maison">
+            Découvrir notre maison
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="cb-footer">
+
+    <div class="cb-wrap cb-footer-top">
+
+      <div>
+        <div class="cb-footer-brand">
+          Le Billot &amp; le Square
+        </div>
+
+        <p>
+          Deux boucheries artisanales à Paris,<br>
+          dans les 14e et 15e arrondissements.
+        </p>
+      </div>
+
+      <nav
+        class="cb-footer-nav"
+        aria-label="Navigation de pied de page"
+      >
+        <a href="/billot-de-daguerre">Le Billot de Daguerre</a>
+        <a href="/boucherie-du-square">Boucherie du Square</a>
+        <a href="/nos-produits">Nos produits</a>
+        <a href="/la-maison">La Maison</a>
+        <a href="/carte-de-saison">Notre carte de saison</a>
+        <a href="/conseils-de-boucher">Conseils de boucher</a>
+      </nav>
+
+    </div>
+
+    <div class="cb-wrap cb-footer-bottom">
+
+      <span>© Le Billot &amp; le Square</span>
+
+      <div>
+        <a href="/mentions-legales">Mentions légales</a>
+        <a href="/confidentialite">Confidentialité</a>
+        <a href="#gestion-cookies">Gérer mes cookies</a>
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
