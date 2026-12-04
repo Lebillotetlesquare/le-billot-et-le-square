@@ -1,96 +1,763 @@
-* blog.css — styles réutilisables des pages d’articles.
-   Les styles du menu sont repris de la page Conseils de boucher. */
+/* ========================================
+   LE BILLOT & LE SQUARE
+   FEUILLE DE STYLE DES ARTICLES DU BLOG
+   ======================================== */
+
+
+/* ========================================
+   HEADER COMMUN DU SITE
+   ======================================== */
 
 .internal-header {
-      background: #0c0b0a;
-      color: white;
-    }
+  background: #0c0b0a;
+  color: white;
+}
 
-    .internal-header .site-header {
-      border-bottom: 1px solid rgba(255,255,255,.16);
-    }
+.internal-header .site-header {
+  border-bottom: 1px solid rgba(255,255,255,.16);
+}
 
-    /* MENU HAMBURGER MOBILE */
 
-    .menu-toggle {
-      display: none;
-      width: 46px;
-      height: 46px;
-      padding: 0;
-      border: 1px solid rgba(255,255,255,.45);
-      background: rgba(0,0,0,.12);
-      cursor: pointer;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      gap: 5px;
-      position: relative;
-      z-index: 1002;
-    }
+/* ========================================
+   MENU HAMBURGER
+   ======================================== */
 
-    .menu-toggle span {
-      display: block;
-      width: 21px;
-      height: 1.5px;
-      background: white;
-      transition: transform .25s ease, opacity .25s ease;
-    }
+.menu-toggle {
+  display: none;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1px solid rgba(255,255,255,.45);
+  background: rgba(0,0,0,.12);
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+  position: relative;
+  z-index: 1002;
+}
 
-    .menu-toggle.is-open span:nth-child(1) {
-      transform: translateY(6.5px) rotate(45deg);
-    }
+.menu-toggle span {
+  display: block;
+  width: 21px;
+  height: 1.5px;
+  background: white;
+  transition: transform .25s ease, opacity .25s ease;
+}
 
-    .menu-toggle.is-open span:nth-child(2) {
-      opacity: 0;
-    }
+.menu-toggle.is-open span:nth-child(1) {
+  transform: translateY(6.5px) rotate(45deg);
+}
 
-    .menu-toggle.is-open span:nth-child(3) {
-      transform: translateY(-6.5px) rotate(-45deg);
-    }
+.menu-toggle.is-open span:nth-child(2) {
+  opacity: 0;
+}
 
-    .mobile-menu {
-      display: none;
-    }
+.menu-toggle.is-open span:nth-child(3) {
+  transform: translateY(-6.5px) rotate(-45deg);
+}
+
+.mobile-menu {
+  display: none;
+}
+
+
+/* ========================================
+   BASE GRAPHIQUE DE L'ARTICLE
+   ======================================== */
+
+.blog-article {
+  --paper: #f8f5ef;
+  --ink: #28231f;
+  --muted: #685f55;
+  --accent: #76563a;
+  --line: #d5ccbf;
+
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.9;
+  overflow-wrap: break-word;
+}
+
+.blog-article *,
+.blog-article *::before,
+.blog-article *::after {
+  box-sizing: border-box;
+}
+
+.blog-article a {
+  color: var(--accent);
+}
+
+.blog-article a:focus-visible,
+.article-skip:focus-visible {
+  outline: 2px solid #a87c50;
+  outline-offset: 5px;
+}
+
+.article-skip {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 1100;
+  background: white;
+  color: #28231f;
+  padding: 12px 20px;
+}
+
+.article-skip:focus {
+  top: 12px;
+}
+
+.blog-article .article-wrap {
+  width: min(1180px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+
+/* ========================================
+   FIL D'ARIANE
+   ======================================== */
+
+.blog-article .article-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 24px 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.blog-article .article-breadcrumb a {
+  text-decoration: none;
+}
+
+.blog-article .article-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+
+/* ========================================
+   EN-TÊTE ÉDITORIAL
+   ======================================== */
+
+.blog-article .article-hero {
+  padding: 54px 0 52px;
+  text-align: center;
+}
+
+.blog-article .article-kicker {
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+  margin: 0 0 20px;
+}
+
+.blog-article h1,
+.blog-article h2,
+.blog-article h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  color: var(--ink);
+  letter-spacing: -.025em;
+}
+
+.blog-article .article-hero h1 {
+  font-size: clamp(48px, 6vw, 86px);
+  line-height: 1.02;
+  max-width: 1000px;
+  margin: 0 auto 30px;
+}
+
+.blog-article .article-hero h1 em {
+  display: block;
+  margin-top: 12px;
+  font-size: .68em;
+  font-weight: 400;
+  color: var(--accent);
+}
+
+.blog-article .article-deck {
+  max-width: 800px;
+  margin: 0 auto 28px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.blog-article .article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 16px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.blog-article .article-meta strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.blog-article .article-rule {
+  display: block;
+  width: 56px;
+  height: 1px;
+  background: #99836b;
+  margin: 28px auto 0;
+}
+
+
+/* ========================================
+   PHOTOGRAPHIE DE COUVERTURE
+   ======================================== */
+
+.blog-article .article-cover {
+  margin: 0 auto 45px;
+}
+
+.blog-article .article-cover img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+.blog-article .article-cover figcaption {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 8px;
+}
+
+
+/* ========================================
+   STRUCTURE DE L'ARTICLE
+   ======================================== */
+
+.blog-article .article-layout {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 245px)
+    minmax(0, 760px);
+  gap: clamp(32px, 6vw, 80px);
+  align-items: start;
+  justify-content: center;
+  padding: 35px 0 72px;
+  border-top: 1px solid var(--line);
+}
+
+
+/* ========================================
+   SOMMAIRE LATÉRAL
+   ======================================== */
+
+.blog-article .article-toc {
+  position: sticky;
+  top: 24px;
+  padding: 6px 24px 10px 0;
+  border-right: 1px solid var(--line);
+}
+
+.blog-article .article-toc .article-kicker {
+  margin-bottom: 12px;
+}
+
+.blog-article .article-toc ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  counter-reset: toc;
+}
+
+.blog-article .article-toc li {
+  counter-increment: toc;
+  margin: 0;
+}
+
+.blog-article .article-toc a {
+  display: flex;
+  gap: 9px;
+  font-size: 12px;
+  line-height: 1.55;
+  text-decoration: none;
+  color: var(--muted);
+  padding: 10px 0;
+  transition: color .2s ease;
+}
+
+.blog-article .article-toc a::before {
+  content: counter(toc, decimal-leading-zero);
+  font-size: 10px;
+  color: var(--accent);
+}
+
+.blog-article .article-toc a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+
+/* ========================================
+   CONTENU RÉDACTIONNEL
+   ======================================== */
+
+.blog-article .article-content {
+  min-width: 0;
+}
+
+.blog-article .article-content section {
+  margin: 0 0 54px;
+  scroll-margin-top: 30px;
+}
+
+.blog-article .article-content h2 {
+  font-size: clamp(36px, 4vw, 51px);
+  line-height: 1.08;
+  margin: 0 0 23px;
+}
+
+.blog-article .article-content h3 {
+  font-size: clamp(27px, 3vw, 34px);
+  line-height: 1.15;
+  margin: 32px 0 15px;
+}
+
+.blog-article .article-content p {
+  margin: 0 0 20px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+
+.blog-article .article-content strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.blog-article .article-content ul {
+  padding-left: 23px;
+  margin: 0 0 22px;
+  color: var(--muted);
+}
+
+.blog-article .article-content li {
+  margin-bottom: 9px;
+}
+
+
+/* ========================================
+   TABLEAUX COMPARATIFS
+   ======================================== */
+
+.blog-article .article-table-wrap {
+  overflow-x: auto;
+  margin: 30px 0;
+  border: 1px solid var(--line);
+}
+
+.blog-article .article-table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 530px;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.blog-article .article-table caption {
+  text-align: left;
+  padding: 15px;
+  font-size: 11px;
+  letter-spacing: .08em;
+  color: var(--muted);
+  background: #efe9df;
+}
+
+.blog-article .article-table th,
+.blog-article .article-table td {
+  padding: 15px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.blog-article .article-table thead th {
+  background: #28231f;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.blog-article .article-table tbody th {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.blog-article .article-table tbody tr:nth-child(even) {
+  background: #efe9df;
+}
+
+.blog-article .article-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+
+/* ========================================
+   ENCADRÉ : LE CHOIX DU BOUCHER
+   ======================================== */
+
+.blog-article .article-choice {
+  background: #efe9df;
+  border: 1px solid var(--line);
+  padding: clamp(24px, 5vw, 44px);
+}
+
+.blog-article .article-choice .article-kicker {
+  color: var(--accent);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.blog-article .article-choice h2 {
+  font-size: clamp(34px, 4vw, 46px);
+}
+
+.blog-article .article-choice .article-signature {
+  margin: 22px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid #c8bbab;
+  color: var(--ink);
+  font-size: 12px;
+}
+
+
+/* ========================================
+   CONSEIL DE CUISSON
+   ======================================== */
+
+.blog-article .article-cooking-note {
+  border-left: 2px solid #99836b;
+  padding: 20px 24px;
+  background: #efe9df;
+}
+
+.blog-article .article-content .article-cooking-note {
+  color: var(--ink);
+}
+
+
+/* ========================================
+   BLOC COMMERCIAL
+   ======================================== */
+
+.blog-article .article-cta {
+  padding: 35px;
+  background: #eee9e0;
+}
+
+.blog-article .article-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #28231f;
+  color: #ffffff;
+  border: 1px solid #28231f;
+  padding: 15px 24px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: none;
+  transition:
+    background .25s ease,
+    border-color .25s ease,
+    color .25s ease;
+}
+
+.blog-article .article-button:hover {
+  background: #76563a;
+  border-color: #76563a;
+  color: #ffffff;
+}
+
+.blog-article .article-button-outline {
+  background: transparent;
+  color: var(--ink);
+}
+
+.blog-article .article-button-outline:hover {
+  color: #ffffff;
+}
+
+.blog-article .article-button:disabled {
+  background: transparent;
+  border-color: #c5b9aa;
+  color: #756d62;
+  cursor: not-allowed;
+}
+
+
+/* ========================================
+   QUESTIONS FRÉQUENTES
+   ======================================== */
+
+.blog-article .article-faq-item {
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+
+.blog-article .article-faq-item h3 {
+  margin: 0 0 12px;
+  font-size: 29px;
+}
+
+.blog-article .article-faq-item p {
+  margin-bottom: 0;
+}
+
+
+/* ========================================
+   NAVIGATION ENTRE LES ARTICLES
+   ======================================== */
+
+.blog-article .article-navigation {
+  border-top: 1px solid var(--line);
+  padding: 35px 0 55px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.blog-article .article-nav-back {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+}
+
+.blog-article .article-nav-next {
+  text-align: right;
+}
+
+.blog-article .article-nav-next small {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+
+/* ========================================
+   MENU MOBILE COMMUN
+   ======================================== */
 
 @media (max-width: 1100px) {
 
-      .site-header {
-        grid-template-columns: 1fr auto;
-      }
+  .site-header {
+    grid-template-columns: 1fr auto;
+  }
 
-      .main-nav,
-      .header-cta {
-        display: none;
-      }
+  .main-nav,
+  .header-cta {
+    display: none;
+  }
 
-      .menu-toggle {
-        display: flex;
-      }
+  .menu-toggle {
+    display: flex;
+  }
 
-      .mobile-menu {
-        position: fixed;
-        inset: 0;
-        z-index: 1000;
-        display: flex;
-        flex-direction: column;
-        padding: 120px 28px 42px;
-        background: rgba(12,11,10,.985);
-        color: white;
-        opacity: 0;
-        visibility: hidden;
-        transform: translateY(-12px);
-        transition:
-          opacity .25s ease,
-          visibility .25s ease,
-          transform .25s ease;
-        overflow-y: auto;
-      }
+  .mobile-menu {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    padding: 120px 28px 42px;
+    background: rgba(12,11,10,.985);
+    color: white;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-12px);
+    transition:
+      opacity .25s ease,
+      visibility .25s ease,
+      transform .25s ease;
+    overflow-y: auto;
+  }
 
-      .mobile-menu.is-open {
-        opacity: 1;
-        visibility: visible;
-        transform: translateY(0);
-      }
+  .mobile-menu.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
 
-      .mobile-menu-inner {
-        width: min(100%, 620px);
+  .mobile-menu-inner {
+    width: min(100%, 620px);
+    margin: 0 auto;
+  }
+
+  .mobile-menu-label {
+    margin: 0 0 16px;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: .25em;
+    color: rgba(255,255,255,.42);
+  }
+
+  .mobile-menu-group {
+    padding: 25px 0;
+    border-bottom: 1px solid rgba(255,255,255,.14);
+  }
+
+  .mobile-menu-main-link {
+    display: block;
+    padding: 9px 0;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(35px, 8vw, 48px);
+    line-height: 1;
+    text-decoration: none;
+    color: white;
+  }
+
+  .mobile-submenu {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin-top: 20px;
+    padding-left: 17px;
+    border-left: 1px solid rgba(255,255,255,.25);
+  }
+
+  .mobile-submenu a {
+    color: rgba(255,255,255,.72);
+    font-size: 14px;
+    line-height: 1.5;
+    text-decoration: none;
+  }
+
+  .mobile-menu-footer {
+    margin-top: 45px;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: .19em;
+    color: rgba(255,255,255,.36);
+  }
+
+  body.menu-open {
+    overflow: hidden;
+  }
+
+}
+
+
+/* ========================================
+   TABLETTES
+   ======================================== */
+
+@media (max-width: 900px) {
+
+  .blog-article .article-layout {
+    grid-template-columns: minmax(0, 760px);
+    gap: 32px;
+  }
+
+  .blog-article .article-toc {
+    position: static;
+    border: 1px solid var(--line);
+    padding: 20px 24px;
+  }
+
+  .blog-article .article-toc ol {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 20px;
+  }
+
+}
+
+
+/* ========================================
+   TÉLÉPHONES
+   ======================================== */
+
+@media (max-width: 600px) {
+
+  .menu-toggle {
+    width: 42px;
+    height: 42px;
+  }
+
+  .mobile-menu {
+    padding: 105px 20px 36px;
+  }
+
+  .blog-article .article-wrap {
+    width: calc(100% - 36px);
+  }
+
+  .blog-article .article-hero {
+    padding: 30px 0 34px;
+  }
+
+  .blog-article .article-hero h1 {
+    font-size: clamp(41px, 11vw, 55px);
+  }
+
+  .blog-article .article-deck {
+    font-size: 14px;
+  }
+
+  .blog-article .article-layout {
+    padding: 22px 0 30px;
+  }
+
+  .blog-article .article-toc ol {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-article .article-content section {
+    margin-bottom: 42px;
+  }
+
+  .blog-article .article-content p {
+    font-size: 14px;
+  }
+
+  .blog-article .article-cover img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .blog-article .article-cta {
+    padding: 22px;
+  }
+
+  .blog-article .article-nav-next {
+    text-align: left;
+  }
+
+}
+
+
+/* ========================================
+   ACCESSIBILITÉ
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .mobile-menu,
+  .menu-toggle span,
+  .blog-article .article-button {
+    transition: none;
+  }
+
+}
