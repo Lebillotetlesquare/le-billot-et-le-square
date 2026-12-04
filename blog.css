@@ -1,0 +1,96 @@
+* blog.css — styles réutilisables des pages d’articles.
+   Les styles du menu sont repris de la page Conseils de boucher. */
+
+.internal-header {
+      background: #0c0b0a;
+      color: white;
+    }
+
+    .internal-header .site-header {
+      border-bottom: 1px solid rgba(255,255,255,.16);
+    }
+
+    /* MENU HAMBURGER MOBILE */
+
+    .menu-toggle {
+      display: none;
+      width: 46px;
+      height: 46px;
+      padding: 0;
+      border: 1px solid rgba(255,255,255,.45);
+      background: rgba(0,0,0,.12);
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      position: relative;
+      z-index: 1002;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 21px;
+      height: 1.5px;
+      background: white;
+      transition: transform .25s ease, opacity .25s ease;
+    }
+
+    .menu-toggle.is-open span:nth-child(1) {
+      transform: translateY(6.5px) rotate(45deg);
+    }
+
+    .menu-toggle.is-open span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle.is-open span:nth-child(3) {
+      transform: translateY(-6.5px) rotate(-45deg);
+    }
+
+    .mobile-menu {
+      display: none;
+    }
+
+@media (max-width: 1100px) {
+
+      .site-header {
+        grid-template-columns: 1fr auto;
+      }
+
+      .main-nav,
+      .header-cta {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+
+      .mobile-menu {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        display: flex;
+        flex-direction: column;
+        padding: 120px 28px 42px;
+        background: rgba(12,11,10,.985);
+        color: white;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-12px);
+        transition:
+          opacity .25s ease,
+          visibility .25s ease,
+          transform .25s ease;
+        overflow-y: auto;
+      }
+
+      .mobile-menu.is-open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      .mobile-menu-inner {
+        width: min(100%, 620px);
