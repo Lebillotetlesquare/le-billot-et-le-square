@@ -1,41 +1,43 @@
 <!DOCTYPE html>
 <html lang="fr">
 
-  <script src="/tarteaucitron.js-master/tarteaucitron.min.js"></script>
-<script src="/cookies-config.js"></script>
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- SEO : Titre de la page -->
+  <!-- SEO -->
   <title>Boucheries artisanales à Paris 14e et 15e | Le Billot &amp; le Square</title>
 
-  <!-- SEO : Meta description -->
   <meta
     name="description"
     content="Le Billot de Daguerre à Paris 14e et la Boucherie du Square à Paris 15e : viandes sélectionnées, bœuf maturé et tout le savoir-faire de vos artisans bouchers."
   >
 
-  <!-- SEO : URL canonique -->
   <link rel="canonical" href="https://lebillotetlesquare.fr/">
 
-<link rel="icon" type="image/png" href="/favicon_lebillotetlesquare.png">
+  <link
+    rel="icon"
+    type="image/png"
+    href="/favicon_lebillotetlesquare.png"
+  >
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Montserrat:wght@400;500;600&amp;display=swap"
     rel="stylesheet"
   >
 
   <!-- Feuille de style principale -->
   <link rel="stylesheet" href="style.css">
 
-  <style>
+  <!-- Gestion du consentement -->
+  <script src="/tarteaucitron.js-master/tarteaucitron.min.js"></script>
+  <script src="/cookies-config.js"></script>
 
+  <style>
     /* =========================================
        MENU HAMBURGER MOBILE
     ========================================= */
@@ -188,7 +190,6 @@
       }
     }
 
-
     /* =========================================
        PHOTOGRAPHIES DE LA SÉLECTION
     ========================================= */
@@ -209,9 +210,7 @@
       height: 100%;
       object-fit: cover;
     }
-
   </style>
-
 </head>
 
 <body>
@@ -228,7 +227,7 @@
 
     <a href="index.html" class="brand">
       <span class="brand-main">
-        Le Billot & le Square
+        Le Billot &amp; le Square
       </span>
       <span class="brand-sub">
         Boucheries artisanales · Paris
@@ -237,11 +236,11 @@
 
     <!-- NAVIGATION DESKTOP -->
 
-    <nav class="main-nav">
+    <nav class="main-nav" aria-label="Navigation principale">
 
       <div class="nav-dropdown">
 
-        <button class="nav-dropdown-button">
+        <button class="nav-dropdown-button" type="button">
           Nos boutiques
           <span class="nav-arrow">⌄</span>
         </button>
@@ -269,6 +268,10 @@
         Notre carte de saison
       </a>
 
+      <a href="/conseils-de-boucher">
+        Conseils de boucher
+      </a>
+
     </nav>
 
     <a href="nos-produits.html" class="header-cta">
@@ -279,6 +282,7 @@
     <!-- BOUTON HAMBURGER MOBILE -->
 
     <button
+      type="button"
       class="menu-toggle"
       id="menuToggle"
       aria-label="Ouvrir le menu"
@@ -346,8 +350,17 @@
         </a>
       </div>
 
+      <div class="mobile-menu-group">
+        <a
+          href="/conseils-de-boucher"
+          class="mobile-menu-main-link"
+        >
+          Conseils de boucher
+        </a>
+      </div>
+
       <div class="mobile-menu-footer">
-        Le Billot & le Square · Paris
+        Le Billot &amp; le Square · Paris
       </div>
 
     </div>
@@ -361,7 +374,7 @@
   <div class="hero-inner">
 
     <p class="eyebrow">
-      Le Billot & le Square
+      Le Billot &amp; le Square
     </p>
 
     <h1>
@@ -401,7 +414,6 @@
 
 </section>
 
-
 <!-- =========================================
      NOS BOUTIQUES
 ========================================= -->
@@ -419,7 +431,7 @@
         Nos adresses
       </p>
 
-     <h2>Rue Daguerre,<br>rue du Commerce</h2>
+      <h2>Rue Daguerre,<br>rue du Commerce</h2>
 
       <p>
         Deux adresses parisiennes, une même exigence de qualité et le goût du conseil.
@@ -429,9 +441,7 @@
 
     <div class="shop-grid">
 
-      <!-- =====================================
-           LE BILLOT DE DAGUERRE
-      ===================================== -->
+      <!-- LE BILLOT DE DAGUERRE -->
 
       <article class="shop-card">
 
@@ -470,10 +480,7 @@
 
       </article>
 
-
-      <!-- =====================================
-           BOUCHERIE DU SQUARE
-      ===================================== -->
+      <!-- BOUCHERIE DU SQUARE -->
 
       <article class="shop-card">
 
@@ -518,7 +525,6 @@
 
 </section>
 
-
 <!-- =========================================
      NOS PRODUITS
 ========================================= -->
@@ -539,7 +545,7 @@
       <h2>À l’étal<br>de nos boucheries</h2>
 
       <p>
-    Découvrez nos spécialités : du bœuf maturé choisi pour son persillage, du bœuf et du veau de sélection limousine, et l’agneau Allaiton de l’Aveyron.
+        Découvrez nos spécialités : du bœuf maturé choisi pour son persillage, du bœuf et du veau de sélection limousine, et l’agneau Allaiton de l’Aveyron.
       </p>
 
     </div>
@@ -632,7 +638,6 @@
 
 </section>
 
-
 <!-- =========================================
      LA MAISON
 ========================================= -->
@@ -656,7 +661,7 @@
     <div class="house-copy">
 
       <p>
-     Dans nos deux boutiques, nous sélectionnons nos viandes avec une grande attention, préparons chaque pièce avec soin et vous conseillons sur le choix des morceaux et leur cuisson.
+        Dans nos deux boutiques, nous sélectionnons nos viandes avec une grande attention, préparons chaque pièce avec soin et vous conseillons sur le choix des morceaux et leur cuisson.
       </p>
 
       <a
@@ -672,7 +677,6 @@
   </div>
 
 </section>
-
 
 <!-- =========================================
      CARTE DE SAISON
@@ -713,7 +717,6 @@
 
 </section>
 
-
 <!-- =========================================
      INFORMATIONS PRATIQUES
 ========================================= -->
@@ -744,18 +747,18 @@
 
         <h3>Le Billot de Daguerre</h3>
 
-<p>
-  10 bis rue Daguerre, 75014 Paris<br>
-  <a href="tel:+33142181341">01 42 18 13 41</a>
-</p>
+        <p>
+          10 bis rue Daguerre, 75014 Paris<br>
+          <a href="tel:+33142181341">01 42 18 13 41</a>
+        </p>
 
-<p>
-  <strong>Horaires d’ouverture</strong><br>
-  Du mardi au vendredi : 8&nbsp;h – 13&nbsp;h et 15&nbsp;h – 19&nbsp;h&nbsp;45<br>
-  Samedi : 8&nbsp;h – 19&nbsp;h&nbsp;45 en continu<br>
-  Dimanche : 8&nbsp;h – 13&nbsp;h<br>
-  Lundi : fermé
-</p>
+        <p>
+          <strong>Horaires d’ouverture</strong><br>
+          Du mardi au vendredi : 8&nbsp;h – 13&nbsp;h et 15&nbsp;h – 19&nbsp;h&nbsp;45<br>
+          Samedi : 8&nbsp;h – 19&nbsp;h&nbsp;45 en continu<br>
+          Dimanche : 8&nbsp;h – 13&nbsp;h<br>
+          Lundi : fermé
+        </p>
 
         <a
           href="billot-de-daguerre.html"
@@ -772,19 +775,20 @@
         <p class="shop-location">
           Paris 15ᵉ · Rue du Commerce
         </p>
-<h3>Boucherie du Square</h3>
-        <p>
-  85 rue du Commerce, 75015 Paris<br>
-  <a href="tel:+33148280441">01 48 28 04 41</a>
-</p>
 
-<p>
-  <strong>Horaires d’ouverture</strong><br>
-  Du mardi au vendredi : 8&nbsp;h – 13&nbsp;h et 15&nbsp;h – 19&nbsp;h&nbsp;45<br>
-  Samedi : 8&nbsp;h – 19&nbsp;h&nbsp;45 en continu<br>
-  Dimanche : 8&nbsp;h – 13&nbsp;h<br>
-  Lundi : fermé
-</p>
+        <h3>Boucherie du Square</h3>
+
+        <p>
+          85 rue du Commerce, 75015 Paris<br>
+          <a href="tel:+33148280441">01 48 28 04 41</a>
+        </p>
+
+        <p>
+          <strong>Horaires d’ouverture</strong><br>
+          Du mardi au vendredi : 8&nbsp;h – 13&nbsp;h et 15&nbsp;h – 19&nbsp;h&nbsp;45<br>
+          Samedi : 8&nbsp;h – 19&nbsp;h&nbsp;45 en continu<br>
+          Dimanche : 8&nbsp;h – 13&nbsp;h<br>
+          Lundi : fermé
         </p>
 
         <a
@@ -803,7 +807,6 @@
 
 </section>
 
-
 <!-- =========================================
      FOOTER
 ========================================= -->
@@ -815,7 +818,7 @@
     <div>
 
       <div class="footer-brand">
-        Le Billot & le Square
+        Le Billot &amp; le Square
       </div>
 
       <p>
@@ -825,7 +828,7 @@
 
     </div>
 
-    <nav class="footer-nav">
+    <nav class="footer-nav" aria-label="Navigation de pied de page">
 
       <a href="billot-de-daguerre.html">
         Le Billot de Daguerre
@@ -847,6 +850,10 @@
         Notre carte de saison
       </a>
 
+      <a href="/conseils-de-boucher">
+        Conseils de boucher
+      </a>
+
     </nav>
 
   </div>
@@ -854,131 +861,76 @@
   <div class="container footer-bottom">
 
     <span>
-      © Le Billot & le Square
+      © Le Billot &amp; le Square
     </span>
 
     <div>
-
-     <a href="mentions-legales.html">
-  Mentions légales
-</a>
-     <a href="confidentialite.html">Confidentialité</a>
+      <a href="mentions-legales.html">
+        Mentions légales
       </a>
-
+      <a href="confidentialite.html">
+        Confidentialité
+      </a>
     </div>
 
   </div>
 
 </footer>
 
-
 <!-- =========================================
      JAVASCRIPT MENU MOBILE
 ========================================= -->
 
 <script>
-
-  const menuToggle =
-    document.getElementById("menuToggle");
-
-  const mobileMenu =
-    document.getElementById("mobileMenu");
-
+  const menuToggle = document.getElementById("menuToggle");
+  const mobileMenu = document.getElementById("mobileMenu");
 
   function closeMobileMenu() {
-
     menuToggle.classList.remove("is-open");
     mobileMenu.classList.remove("is-open");
     document.body.classList.remove("menu-open");
 
-    menuToggle.setAttribute(
-      "aria-expanded",
-      "false"
-    );
-
-    menuToggle.setAttribute(
-      "aria-label",
-      "Ouvrir le menu"
-    );
-
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Ouvrir le menu");
   }
 
-
   function openMobileMenu() {
-
     menuToggle.classList.add("is-open");
     mobileMenu.classList.add("is-open");
     document.body.classList.add("menu-open");
 
-    menuToggle.setAttribute(
-      "aria-expanded",
-      "true"
-    );
-
-    menuToggle.setAttribute(
-      "aria-label",
-      "Fermer le menu"
-    );
-
+    menuToggle.setAttribute("aria-expanded", "true");
+    menuToggle.setAttribute("aria-label", "Fermer le menu");
   }
 
+  menuToggle.addEventListener("click", function () {
+    const isOpen = mobileMenu.classList.contains("is-open");
 
-  menuToggle.addEventListener(
-    "click",
-    function () {
-
-      const isOpen =
-        mobileMenu.classList.contains("is-open");
-
-      if (isOpen) {
-        closeMobileMenu();
-      } else {
-        openMobileMenu();
-      }
-
+    if (isOpen) {
+      closeMobileMenu();
+    } else {
+      openMobileMenu();
     }
-  );
+  });
 
+  mobileMenu.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", closeMobileMenu);
+  });
 
-  mobileMenu
-    .querySelectorAll("a")
-    .forEach(function(link) {
-
-      link.addEventListener(
-        "click",
-        closeMobileMenu
-      );
-
-    });
-
-
-  document.addEventListener(
-    "keydown",
-    function(event) {
-
-      if (
-        event.key === "Escape"
-        &&
-        mobileMenu.classList.contains("is-open")
-      ) {
-        closeMobileMenu();
-      }
-
+  document.addEventListener("keydown", function (event) {
+    if (
+      event.key === "Escape" &&
+      mobileMenu.classList.contains("is-open")
+    ) {
+      closeMobileMenu();
     }
-  );
+  });
 
-
-  window.addEventListener(
-    "resize",
-    function() {
-
-      if (window.innerWidth > 1100) {
-        closeMobileMenu();
-      }
-
+  window.addEventListener("resize", function () {
+    if (window.innerWidth > 1100) {
+      closeMobileMenu();
     }
-  );
-
+  });
 </script>
 
 </body>
