@@ -1,35 +1,44 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Conseils de boucher | Le Billot &amp; le Square</title>
 
-  <meta name="description"
-    content="Les conseils du Billot de Daguerre et de la Boucherie du Square : choix des morceaux, préparation et idées de saison.">
+  <meta
+    name="description"
+    content="Les conseils du Billot de Daguerre et de la Boucherie du Square : choix des morceaux, préparation et idées de saison."
+  >
 
-  <!-- À retirer lors de la publication du premier article -->
-  <meta name="robots" content="noindex, follow">
+  <link
+    rel="canonical"
+    href="https://lebillotetlesquare.fr/conseils-de-boucher"
+  >
 
-  <link rel="canonical"
-    href="https://lebillotetlesquare.fr/conseils-de-boucher">
-
-  <link rel="icon" type="image/png"
-    href="/favicon_lebillotetlesquare.png">
+  <link
+    rel="icon"
+    type="image/png"
+    href="/favicon_lebillotetlesquare.png"
+  >
 
   <!-- GOOGLE FONTS -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Montserrat:wght@400;500;600&amp;display=swap"
-    rel="stylesheet">
+    rel="stylesheet"
+  >
 
   <!-- FEUILLE DE STYLE COMMUNE -->
-  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="/style.css">
 
   <!-- GESTION DES COOKIES -->
+
   <script src="/tarteaucitron.js-master/tarteaucitron.min.js"></script>
   <script src="/cookies-config.js"></script>
 
@@ -151,10 +160,11 @@
       top: 15px;
     }
 
-    /* FIL D'ARIANE */
+    /* FIL D’ARIANE */
 
     .cb-breadcrumb {
       display: flex;
+      flex-wrap: wrap;
       gap: 12px;
       padding: 24px 0;
       font-size: 12px;
@@ -198,7 +208,9 @@
       background: #99836b;
     }
 
-    /* EMPLACEMENT DES ARTICLES */
+    /* ========================================
+       APERÇUS DES ARTICLES
+       ======================================== */
 
     .cb-articles {
       padding-bottom: 75px;
@@ -210,72 +222,123 @@
       margin-bottom: 0;
     }
 
-    .cb-empty {
-      padding: 62px 24px;
-      text-align: center;
-    }
-
-    .cb-empty h2 {
-      font-size: 38px;
-      line-height: 1.2;
-      margin: 0 0 18px;
-    }
-
-    .cb-empty p {
-      max-width: 600px;
-      margin: auto;
-      line-height: 1.9;
-      color: #685f55;
-    }
-
-    /* GRILLE DES FUTURS ARTICLES */
-
     .cb-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 44px 30px;
+      margin-top: 32px;
     }
 
-    .cb-grid:empty {
-      display: none;
+    .cb-card {
+      min-width: 0;
     }
 
-    .cb-card img {
+    .cb-card-image {
+      display: block;
+      overflow: hidden;
+      background: #e8dfd3;
+    }
+
+    .cb-card-image img {
+      display: block;
       width: 100%;
-      aspect-ratio: 4/3;
+      height: auto;
+      aspect-ratio: 3 / 2;
       object-fit: cover;
+      transition: transform .3s ease;
     }
 
-    .cb-card-meta {
-      margin: 20px 0 10px;
+    .cb-card-image:hover img {
+      transform: scale(1.025);
+    }
+
+    .cb-card-content {
+      padding-top: 24px;
+    }
+
+    .cb-card .cb-card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px;
+      margin: 0 0 20px;
       font-size: 12px;
+      line-height: 1.6;
       color: #685f55;
     }
 
+    .cb-card-meta > span:first-child {
+      text-transform: uppercase;
+      letter-spacing: .1em;
+    }
+
     .cb-card h2 {
-      margin: 0 0 14px;
-      font-size: 33px;
-      line-height: 1.15;
+      margin: 0 0 22px;
+      font-size: 34px;
+      line-height: 1.12;
     }
 
     .cb-card h2 a {
       text-decoration: none;
     }
 
-    .cb-card p {
-      margin: 0 0 20px;
+    .cb-card h2 a:hover {
+      color: #76563a;
+    }
+
+    .cb-card h2 em {
+      display: block;
+      margin-top: 8px;
+      color: #76563a;
+    }
+
+    .cb-card .cb-card-chapo {
+      margin: 0 0 26px;
+      font-size: 16px;
+      line-height: 1.85;
+      color: #5f574e;
     }
 
     .cb-link {
       display: inline-block;
       text-decoration: none;
       border-bottom: 1px solid #948270;
-      padding-bottom: 3px;
+      padding-bottom: 5px;
       font-size: 14px;
       font-weight: 500;
     }
 
-    /* PRÉSENTATION ÉDITORIALE */
+    .cb-link:hover {
+      color: #76563a;
+      border-bottom-color: #76563a;
+    }
+
+    /* PREMIER ARTICLE MIS EN AVANT */
+
+    .cb-card:first-child {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: #efe9df;
+    }
+
+    .cb-card:first-child .cb-card-image img {
+      height: 100%;
+      min-height: 420px;
+    }
+
+    .cb-card:first-child .cb-card-content {
+      align-self: center;
+      padding: 42px;
+    }
+
+    .cb-card:first-child h2 {
+      font-size: clamp(34px, 3.2vw, 46px);
+    }
+
+    /* ========================================
+       PRÉSENTATION ÉDITORIALE
+       ======================================== */
 
     .cb-note {
       padding: 65px 0;
@@ -300,7 +363,9 @@
       margin: 0 0 20px;
     }
 
-    /* PIED DE PAGE */
+    /* ========================================
+       PIED DE PAGE
+       ======================================== */
 
     .cb-footer {
       font: 16px/1.8 "Montserrat", sans-serif;
@@ -461,15 +526,16 @@
 
     }
 
-    @media (max-width: 600px) {
+    /* ARTICLES SUR TABLETTE */
 
-      .menu-toggle {
-        width: 42px;
-        height: 42px;
+    @media (min-width: 701px) and (max-width: 950px) {
+
+      .cb-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
-      .mobile-menu {
-        padding: 105px 20px 36px;
+      .cb-card:first-child .cb-card-content {
+        padding: 28px;
       }
 
     }
@@ -502,20 +568,31 @@
         font-size: 11px;
       }
 
-      .cb-empty {
-        padding: 42px 0;
-      }
-
-      .cb-empty h2 {
-        font-size: 34px;
-      }
-
       .cb-articles {
-        padding-bottom: 30px;
+        padding-bottom: 40px;
       }
 
       .cb-grid {
         grid-template-columns: 1fr;
+        margin-top: 24px;
+      }
+
+      .cb-card:first-child {
+        display: block;
+      }
+
+      .cb-card:first-child .cb-card-image img {
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 3 / 2;
+      }
+
+      .cb-card:first-child .cb-card-content {
+        padding: 28px 24px 32px;
+      }
+
+      .cb-card:first-child h2 {
+        font-size: 36px;
       }
 
       .cb-note {
@@ -542,23 +619,54 @@
 
     }
 
+    @media (max-width: 600px) {
+
+      .menu-toggle {
+        width: 42px;
+        height: 42px;
+      }
+
+      .mobile-menu {
+        padding: 105px 20px 36px;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .cb-card-image img {
+        transition: none;
+      }
+
+      .cb-card-image:hover img {
+        transform: none;
+      }
+
+    }
+
   </style>
 </head>
 
 <body>
 
-  <a class="cb-skip" href="#contenu">Aller au contenu</a>
+  <a class="cb-skip" href="#contenu">
+    Aller au contenu
+  </a>
 
   <!-- ========================================
-       HEADER IDENTIQUE À NOS PRODUITS
+       HEADER COMMUN DU SITE
        ======================================== -->
 
   <div class="internal-header">
     <header class="site-header">
 
       <a href="index.html" class="brand">
-        <span class="brand-main">Le Billot &amp; le Square</span>
-        <span class="brand-sub">Boucheries artisanales · Paris</span>
+        <span class="brand-main">
+          Le Billot &amp; le Square
+        </span>
+        <span class="brand-sub">
+          Boucheries artisanales · Paris
+        </span>
       </a>
 
       <!-- NAVIGATION DESKTOP -->
@@ -573,15 +681,21 @@
           </button>
 
           <div class="dropdown-menu">
-            <a href="billot-de-daguerre.html">Le Billot de Daguerre</a>
-            <a href="boucherie-du-square.html">Boucherie du Square</a>
+            <a href="billot-de-daguerre.html">
+              Le Billot de Daguerre
+            </a>
+            <a href="boucherie-du-square.html">
+              Boucherie du Square
+            </a>
           </div>
 
         </div>
 
         <a href="nos-produits.html">Nos produits</a>
         <a href="la-maison.html">La Maison</a>
-        <a href="carte-de-saison.html">Notre carte de saison</a>
+        <a href="carte-de-saison.html">
+          Notre carte de saison
+        </a>
 
       </nav>
 
@@ -619,29 +733,44 @@
 
       <div class="mobile-menu-group">
 
-        <p class="mobile-menu-label">Nos boutiques</p>
+        <p class="mobile-menu-label">
+          Nos boutiques
+        </p>
 
         <div class="mobile-submenu">
-          <a href="billot-de-daguerre.html">Le Billot de Daguerre</a>
-          <a href="boucherie-du-square.html">Boucherie du Square</a>
+          <a href="billot-de-daguerre.html">
+            Le Billot de Daguerre
+          </a>
+          <a href="boucherie-du-square.html">
+            Boucherie du Square
+          </a>
         </div>
 
       </div>
 
       <div class="mobile-menu-group">
-        <a href="nos-produits.html" class="mobile-menu-main-link">
+        <a
+          href="nos-produits.html"
+          class="mobile-menu-main-link"
+        >
           Nos produits
         </a>
       </div>
 
       <div class="mobile-menu-group">
-        <a href="la-maison.html" class="mobile-menu-main-link">
+        <a
+          href="la-maison.html"
+          class="mobile-menu-main-link"
+        >
           La Maison
         </a>
       </div>
 
       <div class="mobile-menu-group">
-        <a href="carte-de-saison.html" class="mobile-menu-main-link">
+        <a
+          href="carte-de-saison.html"
+          class="mobile-menu-main-link"
+        >
           Notre carte de saison
         </a>
       </div>
@@ -660,14 +789,16 @@
 
   <main id="contenu" class="cb-page">
 
-    <!-- FIL D'ARIANE -->
+    <!-- FIL D’ARIANE -->
 
     <div class="cb-wrap">
 
       <nav class="cb-breadcrumb" aria-label="Fil d’Ariane">
         <a href="/">Accueil</a>
         <span aria-hidden="true">/</span>
-        <span aria-current="page">Conseils de boucher</span>
+        <span aria-current="page">
+          Conseils de boucher
+        </span>
       </nav>
 
     </div>
@@ -696,7 +827,9 @@
 
     </section>
 
-    <!-- ARTICLES -->
+    <!-- ========================================
+         ARTICLES
+         ======================================== -->
 
     <section
       class="cb-articles cb-wrap"
@@ -707,27 +840,74 @@
         Du comptoir à votre table
       </p>
 
-      <!-- Supprimer ce bloc lors de l'ajout du premier article -->
+      <div class="cb-grid">
 
-      <div class="cb-empty">
+        <!-- ARTICLE : QUELLE VIANDE CHOISIR POUR NOËL ? -->
 
-        <h2>Nos premiers conseils arrivent bientôt.</h2>
+        <article
+          class="cb-card"
+          aria-labelledby="article-noel-title"
+        >
 
-        <p>
-          Choix des morceaux, gestes de préparation et idées
-          de saison : retrouvez prochainement les conseils
-          de nos équipes.
-        </p>
+          <a
+            class="cb-card-image"
+            href="/conseils-de-boucher/quelle-viande-choisir-noel"
+            aria-label="Lire : Quelle viande choisir pour Noël ?"
+          >
+            <img
+              src="/images/volaille-de-noel.jpg"
+              alt="Sélection de volailles présentées dans la vitrine de la boucherie"
+              width="680"
+              height="453"
+              decoding="async"
+            >
+          </a>
+
+          <div class="cb-card-content">
+
+            <p class="cb-card-meta">
+              <span>Repas de fêtes</span>
+              <span aria-hidden="true">·</span>
+              <time datetime="2026-12-04">
+                4 décembre 2026
+              </time>
+            </p>
+
+            <h2 id="article-noel-title">
+              <a href="/conseils-de-boucher/quelle-viande-choisir-noel">
+                Quelle viande choisir pour Noël ?
+                <em>Les conseils de votre artisan boucher</em>
+              </a>
+            </h2>
+
+            <p class="cb-card-chapo">
+              Chapon, poularde, pintade, bœuf ou gibier :
+              quelle viande choisir pour votre repas de Noël ?
+              Alain Vang vous guide selon vos envies, le nombre
+              de convives et votre menu, et partage ses conseils
+              pour réussir la préparation.
+            </p>
+
+            <a
+              class="cb-link"
+              href="/conseils-de-boucher/quelle-viande-choisir-noel"
+            >
+              Lire l’article
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- Ajouter les prochains aperçus d’articles ici. -->
 
       </div>
 
-      <!-- Ajouter ici les futurs aperçus d'articles -->
-
-      <div class="cb-grid"></div>
-
     </section>
 
-    <!-- PRÉSENTATION ÉDITORIALE -->
+    <!-- ========================================
+         PRÉSENTATION ÉDITORIALE
+         ======================================== -->
 
     <section
       class="cb-note"
@@ -738,7 +918,9 @@
 
         <div>
 
-          <p class="cb-kicker">Le goût du métier</p>
+          <p class="cb-kicker">
+            Le goût du métier
+          </p>
 
           <h2 id="conseil-title">
             Un bon repas commence<br>
@@ -756,7 +938,7 @@
           </p>
 
           <p>
-            Ce journal prolongera cet échange : des idées
+            Ce journal prolonge cet échange : des idées
             de saison, des repères utiles et le plaisir
             de partager de beaux produits.
           </p>
@@ -773,7 +955,9 @@
 
   </main>
 
-  <!-- FOOTER -->
+  <!-- ========================================
+       FOOTER
+       ======================================== -->
 
   <footer class="cb-footer">
 
@@ -797,12 +981,20 @@
         aria-label="Navigation de pied de page"
       >
 
-        <a href="/billot-de-daguerre">Le Billot de Daguerre</a>
-        <a href="/boucherie-du-square">Boucherie du Square</a>
+        <a href="/billot-de-daguerre">
+          Le Billot de Daguerre
+        </a>
+        <a href="/boucherie-du-square">
+          Boucherie du Square
+        </a>
         <a href="/nos-produits">Nos produits</a>
         <a href="/la-maison">La Maison</a>
-        <a href="/carte-de-saison">Notre carte de saison</a>
-        <a href="/conseils-de-boucher">Conseils de boucher</a>
+        <a href="/carte-de-saison">
+          Notre carte de saison
+        </a>
+        <a href="/conseils-de-boucher">
+          Conseils de boucher
+        </a>
 
       </nav>
 
@@ -822,7 +1014,9 @@
 
   </footer>
 
-  <!-- JAVASCRIPT MENU MOBILE COMMUN -->
+  <!-- ========================================
+       JAVASCRIPT MENU MOBILE COMMUN
+       ======================================== -->
 
   <script>
 
@@ -830,29 +1024,24 @@
     const mobileMenu = document.getElementById("mobileMenu");
 
     function closeMobileMenu() {
-
       menuToggle.classList.remove("is-open");
       mobileMenu.classList.remove("is-open");
       document.body.classList.remove("menu-open");
 
       menuToggle.setAttribute("aria-expanded", "false");
       menuToggle.setAttribute("aria-label", "Ouvrir le menu");
-
     }
 
     function openMobileMenu() {
-
       menuToggle.classList.add("is-open");
       mobileMenu.classList.add("is-open");
       document.body.classList.add("menu-open");
 
       menuToggle.setAttribute("aria-expanded", "true");
       menuToggle.setAttribute("aria-label", "Fermer le menu");
-
     }
 
     menuToggle.addEventListener("click", function () {
-
       const isOpen = mobileMenu.classList.contains("is-open");
 
       if (isOpen) {
@@ -860,7 +1049,6 @@
       } else {
         openMobileMenu();
       }
-
     });
 
     mobileMenu.querySelectorAll("a").forEach(function (link) {
@@ -868,22 +1056,18 @@
     });
 
     document.addEventListener("keydown", function (event) {
-
       if (
         event.key === "Escape" &&
         mobileMenu.classList.contains("is-open")
       ) {
         closeMobileMenu();
       }
-
     });
 
     window.addEventListener("resize", function () {
-
       if (window.innerWidth > 1100) {
         closeMobileMenu();
       }
-
     });
 
   </script>
